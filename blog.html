@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Devin's Blog</title>
+    <style>
+      header {
+        text-align: center;
+        background: black;
+      }
+      h1 {
+        color: white;
+      }
+      ul {
+        padding: 10px;
+      }
+      li {
+        display: inline;
+        padding: 0px 10px 0px 10px;
+        color: gold;
+      }
+      body {
+        background: rgb(60, 60, 60);
+        text-align: center;
+      }
+      h2 {
+        color: gold;
+        text-align: center;
+      }
+      p {
+        color: white;
+        text-align: center;
+      }
+      @media (max-width: 500px) {
+        h1 {
+          font-size: 36px;
+          padding: 5px;
+        }
+        li {
+          padding: 5px;
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Devin's Blog!</h1>
+      <ul>
+        <li>About Me</li>
+        <li>Contact Info</li>
+      </ul>
+    </header>
+    <h2>Post 1</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+      veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+      commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+      velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+      cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
+      est laborum.
+    </p>
+    <h2>Post 2</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+      veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+      commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+      velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+      cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
+      est laborum.
+    </p>
+    <h2>Post 3</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+      veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+      commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+      velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+      cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
+      est laborum.
+    </p>
+    <button>Click Me!</button>
+    <script>
+      $("button").on("click", function () {
+        alert("Clicked!");
+      });
+    </script>
+  </body>
+</html>
